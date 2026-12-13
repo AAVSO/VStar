@@ -32,7 +32,7 @@ authors:
     family-names: Camargo
     affiliation: Citizen Sky
 repository-code: 'https://github.com/AAVSO/VStar'
-url: 'https://www.aavso.org/vstar'
+url: 'https://aavso.github.io/VStar/'
 abstract: >-
   VStar is a multi-platform, free, open source application
   for visualizing and analyzing time-series data. It is
@@ -57,5 +57,19 @@ keywords:
   - light curve
   - phase plot
 license: AGPL-3.0
-version: 2.24.0
-date-released: '2024-01-31'
+version: 2.25.0
+date-released: '2025-05-25'
+preferred-citation:
+  type: article
+  authors:
+    - given-names: David
+      family-names: Benn
+      orcid: 'https://orcid.org/0000-0003-3839-8643'
+  title: 'Algorithms + Observations = VStar'
+  journal: 'Journal of the American Association of Variable Star Observers'
+  volume: 40
+  issue: 2
+  start: 852
+  end: 866
+  year: 2012
+  url: 'https://apps.aavso.org/jaavso/article/2881/'

@@ -122,6 +122,7 @@ public class ResourceAccessor {
      * Returns the HTML help resource URL.
      * 
      * @return The URL of the HTML help file.
+     * @deprecated
      */
     public static URL getHelpHTMLResource() {
         // This is where it will be in vstar.jar (see build.xml).

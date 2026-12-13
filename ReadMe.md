@@ -19,7 +19,7 @@ VStar can load observation data from files, URL-accessible data, or the AAVSO In
 Database, display interactive light curves and phase plots, and perform period 
 analysis.
 
-[Plug-ins](https://www.aavso.org/vstar-plugin-library) allow VStar's functionality to be extended.
+[Plug-ins](https://aavso.github.io/VStar/docs/vstar/release/plugin/) allow VStar's functionality to be extended.
 
 ### Installation
 In order to run VStar, you need to have version 1.8 or higher of the Java 
