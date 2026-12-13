@@ -78,6 +78,22 @@
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
 
+  .button {
+    display: inline-block;
+    margin-top: 0.9rem;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    transition: border-color 0.15s, background 0.15s;
+  }
+
+  .button:hover {
+    text-decoration: none;
+    border-color: var(--accent);
+    background: rgba(88, 166, 255, 0.1);
+  }
+
   footer {
     text-align: center;
     padding: 2rem 1rem;
@@ -115,6 +131,10 @@
       <a href="https://ui.adsabs.harvard.edu/abs/2012JAVSO..40..852B/abstract">ADS</a>
     </blockquote>
     <p>The article outlines VStar's development, use, and plans for its future.</p>
+    <p>GitHub's <strong>Cite this repository</strong> button, in the sidebar of the repository page,
+       gives this reference in APA and BibTeX formats, generated from
+       <a href="https://github.com/AAVSO/VStar/blob/master/CITATION.cff"><code>CITATION.cff</code></a>.</p>
+    <a class="button" href="https://github.com/AAVSO/VStar">Cite this repository on GitHub &rarr;</a>
   </section>
 
   <section>
