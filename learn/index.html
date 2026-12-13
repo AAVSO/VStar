@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VStar &mdash; Learn</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --text-muted: #8b949e;
+    --accent: #58a6ff;
+    --header-bg: linear-gradient(135deg, #0d1117 0%, #1a2332 50%, #0d1117 100%);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  header h1 { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; }
+  header p { color: var(--text-muted); font-size: 0.9rem; margin-top: 0.25rem; }
+
+  header .home-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  header .home-link:hover { text-decoration: underline; }
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+    flex: 1;
+    width: 100%;
+  }
+
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  section h2 { font-size: 1.1rem; font-weight: 600; color: var(--accent); margin-bottom: 0.5rem; }
+  section h3 { font-size: 0.95rem; font-weight: 600; margin-top: 1rem; }
+  section p, section li { font-size: 0.9rem; color: var(--text-muted); }
+  section p + p { margin-top: 0.6rem; }
+  section ul { padding-left: 1.25rem; margin-top: 0.35rem; }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0 1.5rem;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>VStar &mdash; Learn</h1>
+  <p>Getting started, tutorials, and a tour of what VStar can do</p>
+  <a class="home-link" href="../">&larr; Back to VStar Project Hub</a>
+</header>
+
+<main>
+
+  <section>
+    <h2>Getting started</h2>
+    <p>The easiest way to get data to plot is to request it directly from the AAVSO International
+       Database. Choose <strong>File &rarr; New Star from AAVSO Database&hellip;</strong>, pick a star
+       from one of the star groups or type the name of any star in the database, then click OK.
+       You can change the date range, or tick <strong>All Times?</strong> to load every observation.</p>
+    <p>You can create your own groups of favourite stars in the <strong>Star Groups</strong> tab
+       under <strong>File &rarr; Preferences&hellip;</strong>, and filter the data to highlight
+       your own observations.</p>
+  </section>
+
+  <section>
+    <h2>Tutorials and guides</h2>
+    <ul>
+      <li><a href="../docs/vstar/release/user_manual/VStarUserManual.pdf">VStar User Manual</a>
+          &mdash; walks through all of VStar's features. Best read with VStar open alongside.</li>
+      <li><a href="../docs/vstar/release/plugin/5-Star%20Tutorial%20edited%20-%20v2.pdf">5-Star Data Analysis Tutorial</a>
+          (revised June 2014 by Paul York) &mdash; introduces basic light curve and data analysis
+          concepts using VStar. Recommended for anyone new to variable star data analysis.</li>
+      <li><a href="https://github.com/AAVSO/VStar/wiki">VStar Wiki</a>
+          &mdash; installation recipes, plugin details, and other useful information.</li>
+      <li><a href="https://strangequark.me/category/astronomy-science/vstar/">David Benn's VStar blog</a>
+          &mdash; worked examples of data analysis with VStar.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Video and presentations</h2>
+    <ul>
+      <li><a href="https://archive.aavso.org/sites/default/files/vstar/VStarVideoTutorial.mp4">5-minute introductory video</a>
+          by VStar CHOICE course graduate George Sjoberg (95&nbsp;MB .mp4, or
+          <a href="https://archive.aavso.org/sites/default/files/vstar/VStarVideoTutorial.zip">90&nbsp;MB zip</a>).</li>
+      <li>Presentation on VStar:
+          <a href="https://archive.aavso.org/sites/default/files/meetings/fall10/VStar-SJB.ppt">English</a> &middot;
+          <a href="https://archive.aavso.org/sites/default/files/meetings/fall10/VStar-SJB-sp.ppt">Spanish</a>
+          (PowerPoint).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What VStar can do</h2>
+    <div class="features">
+      <div>
+        <h3>Mean curve</h3>
+        <ul>
+          <li>plot with or without error bars</li>
+          <li>change the bin size</li>
+          <li>view as a plot or a table</li>
+          <li>save or print results</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Phase plot</h3>
+        <ul>
+          <li>default period and epoch from VSX, or set your own</li>
+          <li>choose the band to phase</li>
+          <li>show means of the plot</li>
+          <li>view as a plot or a table</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Period analysis</h3>
+        <ul>
+          <li>Date Compensated Discrete Fourier Transform (DC DFT)</li>
+          <li>CLEANest period refinement</li>
+          <li>Weighted Wavelet Z-Transform (WWZ) for time-frequency analysis</li>
+          <li>create phase plots from selected periods</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Polynomial fit</h3>
+        <ul>
+          <li>choose the series to fit</li>
+          <li>choose the polynomial degree</li>
+          <li>show residuals</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Plugins</h3>
+        <ul>
+          <li>install from <strong>Tool &rarr; Plug-in Manager&hellip;</strong></li>
+          <li>load data from surveys such as ASAS-SN, ZTF, Gaia, Kepler and TESS</li>
+          <li>filters, models, converters and more period analysis methods</li>
+          <li>see the <a href="../docs/vstar/release/plugin/">plugin docs</a>, or
+              <a href="../docs/vstar/release/plugin/vstar_plugin_dev.pdf">write your own</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Courses</h2>
+    <p>The AAVSO's CHOICE online courses have included a beginners' course on using VStar
+       and an advanced course on analysing data with VStar.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p><a href="https://github.com/AAVSO/VStar">AAVSO/VStar</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VStar &mdash; About &amp; Citing</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --text-muted: #8b949e;
+    --accent: #58a6ff;
+    --header-bg: linear-gradient(135deg, #0d1117 0%, #1a2332 50%, #0d1117 100%);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  header h1 { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; }
+  header p { color: var(--text-muted); font-size: 0.9rem; margin-top: 0.25rem; }
+
+  header .home-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  header .home-link:hover { text-decoration: underline; }
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+    flex: 1;
+    width: 100%;
+  }
+
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  section h2 { font-size: 1.1rem; font-weight: 600; color: var(--accent); margin-bottom: 0.5rem; }
+  section p { font-size: 0.9rem; color: var(--text-muted); }
+  section p + p { margin-top: 0.6rem; }
+
+  blockquote {
+    margin-top: 0.6rem;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--accent);
+    background: rgba(88, 166, 255, 0.06);
+    font-size: 0.9rem;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>VStar &mdash; About &amp; Citing</h1>
+  <p>History, credits, citation, and licensing</p>
+  <a class="home-link" href="../">&larr; Back to VStar Project Hub</a>
+</header>
+
+<main>
+
+  <section>
+    <h2>About VStar</h2>
+    <p>VStar is a multi-platform variable star data visualisation and analysis tool. It was
+       originally developed as part of the AAVSO's Citizen Sky project, which was sponsored by
+       the AAVSO and NSF award DRL-0840188.</p>
+    <p>VStar is the creation of lead developer David Benn, with help from a number of
+       <a href="https://github.com/AAVSO/VStar/graphs/contributors">volunteer contributors</a>.</p>
+  </section>
+
+  <section>
+    <h2>Citing VStar</h2>
+    <p>When citing the use of VStar in a paper, please use this reference:</p>
+    <blockquote>
+      Benn, D. 2012, &ldquo;Algorithms + Observations = VStar&rdquo;, <em>JAAVSO</em>, 40, 852.
+      <a href="https://ui.adsabs.harvard.edu/abs/2012JAVSO..40..852B/abstract">ADS</a>
+    </blockquote>
+    <p>The article outlines VStar's development, use, and plans for its future.</p>
+  </section>
+
+  <section>
+    <h2>Licence</h2>
+    <p>VStar is free software, available under the
+       <a href="https://www.gnu.org/licenses/agpl-3.0.en.html">GNU Affero General Public License, version 3</a>.
+       The source code is on <a href="https://github.com/AAVSO/VStar">GitHub</a>.</p>
+  </section>
+
+  <section>
+    <h2>Third-party libraries</h2>
+    <p>For the external libraries VStar uses, with their licences and links to source code, see
+       <a href="https://github.com/AAVSO/VStar/blob/master/extlib/ReadMe.txt"><code>extlib/ReadMe.txt</code></a>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p><a href="https://github.com/AAVSO/VStar">AAVSO/VStar</a></p>
+</footer>
+
+</body>
+</html>

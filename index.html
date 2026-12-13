@@ -130,11 +130,11 @@
 
   .tile:active { transform: scale(0.99); }
 
-  /* Centre a lone last tile (3rd item alone on its row in the 2-col grid) */
-  .tile:last-child:nth-child(3) {
-    grid-column: 1 / -1;
-    max-width: calc(50% - 0.625rem);
-    justify-self: center;
+  .intro {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+    text-align: center;
   }
 
   .tile h2 {
@@ -147,6 +147,9 @@
     font-size: 0.9rem;
     color: var(--text-muted);
   }
+
+  .tile p a { color: var(--accent); text-decoration: none; }
+  .tile p a:hover { text-decoration: underline; }
 
   .tile .arrow {
     margin-top: auto;
@@ -194,13 +197,62 @@
     </div>
     <nav class="header-links">
       <a href="https://github.com/AAVSO/VStar">GitHub</a>
-      <a href="https://github.com/AAVSO/VStar/wiki">VStar Wiki</a>
+      <a href="https://github.com/AAVSO/VStar/wiki">Wiki</a>
     </nav>
   </div>
 </header>
 
 <main>
+  <p class="intro">
+    VStar is a multi-platform, easy-to-use variable star data visualisation and analysis tool,
+    originally developed as part of the AAVSO's Citizen Sky project. Load observations from the
+    AAVSO International Database, other surveys, or your own files, then plot light curves,
+    create phase plots, and search for periods.
+  </p>
+
   <div class="tiles">
+
+    <div class="tile">
+      <h2>Get VStar</h2>
+      <p>Version <span id="release-tag">2.25.0</span> for Windows, macOS and Linux.
+         Requires Java 1.8 or later.</p>
+      <div class="tile-links">
+        <a href="https://github.com/AAVSO/VStar/releases/latest">Download &rarr;</a>
+        <a href="https://github.com/AAVSO/VStar/wiki/Installation-Recipes">Install &rarr;</a>
+        <a id="changelog-link" href="https://github.com/AAVSO/VStar/blob/2.25.0/ChangeLog.txt">Change log &rarr;</a>
+      </div>
+    </div>
+
+    <div class="tile">
+      <h2>Documentation</h2>
+      <p>User manual, plugin development guide, and individual plugin docs.
+         Published automatically from release tags. New to VStar? Start with Learn.</p>
+      <div class="tile-links">
+        <a href="learn/">Learn &rarr;</a>
+        <a href="docs/vstar/snapshot/">Snapshot &rarr;</a>
+        <a href="docs/vstar/release/">Latest release &rarr;</a>
+      </div>
+    </div>
+
+    <div class="tile">
+      <h2>Community &amp; Help</h2>
+      <p>Ask questions and share results on the AAVSO forums, read worked examples,
+         or report a problem. For download or installation trouble, email
+         AAVSO HQ at <a href="mailto:aavso@aavso.org">aavso@aavso.org</a>.</p>
+      <div class="tile-links">
+        <a href="https://forums.aavso.org/c/technology/vstar/32">VStar forum &rarr;</a>
+        <a href="https://forums.aavso.org/c/science/data-analysis/17">Data analysis &rarr;</a>
+        <a href="https://strangequark.me/category/astronomy-science/vstar/">Blog &rarr;</a>
+        <a href="https://github.com/AAVSO/VStar/issues">Issues &rarr;</a>
+      </div>
+    </div>
+
+    <a class="tile" href="about/">
+      <h2>About &amp; Citing</h2>
+      <p>Project history and credits, how to cite VStar in a paper,
+         licence, and third-party libraries.</p>
+      <span class="arrow">About VStar &rarr;</span>
+    </a>
 
     <a class="tile" href="health/">
       <h2>Project Health</h2>
@@ -209,18 +261,8 @@
       <span class="arrow">View dashboard &rarr;</span>
     </a>
 
-    <div class="tile">
-      <h2>Documentation</h2>
-      <p>User manual, plugin development guide, and individual plugin docs.
-         Published automatically from release tags.</p>
-      <div class="tile-links">
-        <a href="docs/vstar/snapshot/">Snapshot &rarr;</a>
-        <a href="docs/vstar/release/">Latest release &rarr;</a>
-      </div>
-    </div>
-
     <a class="tile" href="javadoc/">
-      <h2>API Documentation</h2>
+      <h2>Javadoc</h2>
       <p>Javadoc for the latest snapshot release and the most recent stable
          <code>X.Y.Z</code> release. Published automatically from release tags.</p>
       <span class="arrow">Browse Javadoc &rarr;</span>
@@ -235,6 +277,20 @@
     Site updated automatically by GitHub Actions.
   </p>
 </footer>
+
+<script>
+  fetch('docs/data/docs.json')
+    .then(r => r.json())
+    .then(d => {
+      if (d.release && d.release.tag) {
+        const tag = d.release.tag;
+        document.getElementById('release-tag').textContent = tag;
+        document.getElementById('changelog-link').href =
+          'https://github.com/AAVSO/VStar/blob/' + encodeURIComponent(tag) + '/ChangeLog.txt';
+      }
+    })
+    .catch(() => {});
+</script>
 
 </body>
 </html>
