@@ -130,6 +130,15 @@
 
   .tile:active { transform: scale(0.99); }
 
+  /* Centre a lone last tile in the 2-column grid */
+  @media (min-width: 640px) {
+    .tile:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      max-width: calc(50% - 0.625rem);
+      justify-self: center;
+    }
+  }
+
   .intro {
     color: var(--text-muted);
     font-size: 0.95rem;
@@ -223,16 +232,12 @@
       </div>
     </div>
 
-    <div class="tile">
+    <a class="tile" href="docs/">
       <h2>Documentation</h2>
-      <p>User manual, plugin development guide, and individual plugin docs.
-         Published automatically from release tags. New to VStar? Start with Learn.</p>
-      <div class="tile-links">
-        <a href="learn/">Learn &rarr;</a>
-        <a href="docs/vstar/snapshot/">Snapshot &rarr;</a>
-        <a href="docs/vstar/release/">Latest release &rarr;</a>
-      </div>
-    </div>
+      <p>User manual, plugin docs, getting started guides, and Javadoc,
+         for the latest snapshot and stable releases. New to VStar? Start with Learn.</p>
+      <span class="arrow">Browse documentation &rarr;</span>
+    </a>
 
     <div class="tile">
       <h2>Community &amp; Help</h2>
@@ -245,13 +250,6 @@
         <a href="https://github.com/AAVSO/VStar/issues">Issues &rarr;</a>
       </div>
     </div>
-
-    <a class="tile" href="javadoc/">
-      <h2>Javadoc</h2>
-      <p>Javadoc for the latest snapshot release and the most recent stable
-         <code>X.Y.Z</code> release. Published automatically from release tags.</p>
-      <span class="arrow">Browse Javadoc &rarr;</span>
-    </a>
 
     <a class="tile" href="health/">
       <h2>Project Health</h2>
