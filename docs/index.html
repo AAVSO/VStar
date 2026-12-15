@@ -78,6 +78,15 @@
   .card:hover { border-color: var(--accent); background: var(--surface-hover); }
   .card:active { transform: scale(0.99); }
 
+  /* Centre a lone last card in the 2-column grid */
+  @media (min-width: 600px) {
+    .card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      max-width: calc(50% - 0.625rem);
+      justify-self: center;
+    }
+  }
+
   .card h2 { font-size: 1.1rem; font-weight: 600; color: var(--accent); }
   .card p { font-size: 0.9rem; color: var(--text-muted); }
 
@@ -113,15 +122,15 @@
 
     <a class="card" href="vstar/snapshot/">
       <h2>Snapshot</h2>
-      <p>Docs built from the latest snapshot release tag.
-         Published automatically by the Docs workflow.</p>
+      <p>User manual, plugin docs, and Javadoc built from the latest snapshot release tag.
+         Published automatically by the Docs and Javadoc workflows.</p>
       <span class="arrow">Browse snapshot docs &rarr;</span>
     </a>
 
     <a class="card" href="vstar/release/">
       <h2>Latest stable release</h2>
-      <p>Docs built from the most recent stable <code>X.Y.Z</code> release tag.
-         Published automatically by the Docs workflow.</p>
+      <p>User manual, plugin docs, and Javadoc built from the most recent stable
+         <code>X.Y.Z</code> release tag. Published automatically by the Docs and Javadoc workflows.</p>
       <span class="arrow">Browse release docs &rarr;</span>
     </a>
 
@@ -130,14 +139,6 @@
       <p>Getting started, tutorials, video, and presentations. Start here if you are new to VStar.</p>
       <span class="arrow">Start learning &rarr;</span>
     </a>
-
-    <a class="card" href="../javadoc/">
-      <h2>Javadoc</h2>
-      <p>API documentation for the latest snapshot and the most recent stable
-         <code>X.Y.Z</code> release. Published automatically by the Javadoc workflow.</p>
-      <span class="arrow">Browse Javadoc &rarr;</span>
-    </a>
-
   </div>
 </main>
 
