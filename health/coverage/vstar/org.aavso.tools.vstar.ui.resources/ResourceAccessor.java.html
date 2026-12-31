@@ -122,41 +122,42 @@ import org.aavso.tools.vstar.vela.VeLaStandardLibrary;
      * Returns the HTML help resource URL.
      * 
      * @return The URL of the HTML help file.
+     * @deprecated
      */
     public static URL getHelpHTMLResource() {
         // This is where it will be in vstar.jar (see build.xml).
-<span class="nc" id="L128">        URL url = ResourceAccessor.class.getResource(&quot;/help/html/HelpContents.html&quot;);</span>
+<span class="nc" id="L129">        URL url = ResourceAccessor.class.getResource(&quot;/help/html/HelpContents.html&quot;);</span>
 
-<span class="nc bnc" id="L130" title="All 2 branches missed.">        if (url == null) {</span>
+<span class="nc bnc" id="L131" title="All 2 branches missed.">        if (url == null) {</span>
             // Otherwise, look in resources dir under ui (e.g. if running
             // from Eclipse, not from a distribution of vstar.jar).
-<span class="nc" id="L133">            url = ResourceAccessor.class.getResource(&quot;help/html/HelpContents.html&quot;);</span>
+<span class="nc" id="L134">            url = ResourceAccessor.class.getResource(&quot;help/html/HelpContents.html&quot;);</span>
         }
 
-<span class="nc" id="L136">        return url;</span>
+<span class="nc" id="L137">        return url;</span>
     }
 
     /**
      * Returns the base URL of the VSX API.
      */
     public static String getVsxApiUrlBase() {
-<span class="fc" id="L143">        return &quot;https://vsx.aavso.org/index.php?view=&quot;;</span>
+<span class="fc" id="L144">        return &quot;https://vsx.aavso.org/index.php?view=&quot;;</span>
     }
 
     // ** Version info. **
 
     public static String getVersionString() {
-<span class="fc" id="L149">        return &quot;2.25.0&quot;;</span>
+<span class="fc" id="L150">        return &quot;2.25.0&quot;;</span>
         // + &quot;-dev-&quot; + RevisionAccessor.getRevNum() + &quot;-&quot; +
         // RevisionAccessor.getBuildTimeStamp();
     }
 
     public static String getRevNum() {
-<span class="fc" id="L155">        return RevisionAccessor.getRevNum();</span>
+<span class="fc" id="L156">        return RevisionAccessor.getRevNum();</span>
     }
 
     public static String getBuildTimeStamp() {
-<span class="fc" id="L159">        return RevisionAccessor.getBuildTimeStamp();</span>
+<span class="fc" id="L160">        return RevisionAccessor.getBuildTimeStamp();</span>
     }
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>
