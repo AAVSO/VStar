@@ -287,6 +287,9 @@
 
   .card-footer a:hover { text-decoration: underline; }
 
+  .card-footer .sep,
+  .sub-card-footer .sep { color: var(--text-muted); margin: 0 0.2rem; }
+
   .card-footer .footnote {
     color: var(--text-muted);
     font-size: 0.78rem;
@@ -344,7 +347,7 @@
       <p>Continuous integration &amp; code quality dashboard</p>
     </div>
     <nav class="header-links">
-      <a href="../">&larr; Project Hub</a>
+      <a href="../">&larr; VStar Hub</a>
       <a href="../javadoc/">Javadoc</a>
       <a href="https://github.com/AAVSO/VStar">GitHub</a>
     </nav>
@@ -355,8 +358,6 @@
   <div class="badges">
     <a href="https://github.com/AAVSO/VStar/actions/workflows/vstar-UT.yml"><img src="https://github.com/AAVSO/VStar/actions/workflows/vstar-UT.yml/badge.svg" alt="VStar UTs"></a>
     <a href="https://github.com/AAVSO/VStar/actions/workflows/plugin-UT.yml"><img src="https://github.com/AAVSO/VStar/actions/workflows/plugin-UT.yml/badge.svg" alt="Plugin UTs"></a>
-    <a href="https://github.com/AAVSO/VStar/actions/workflows/spotbugs.yml"><img src="https://github.com/AAVSO/VStar/actions/workflows/spotbugs.yml/badge.svg" alt="SpotBugs"></a>
-    <a href="https://github.com/AAVSO/VStar/actions/workflows/checkerframework.yml"><img src="https://github.com/AAVSO/VStar/actions/workflows/checkerframework.yml/badge.svg" alt="Checker Framework"></a>
   </div>
 
   <div class="grid">
@@ -377,6 +378,8 @@
       </div>
       <div class="card-footer">
         <a href="coverage/vstar/">Browse VStar UT coverage report</a>
+        <span class="sep">&middot;</span>
+        <a href="https://github.com/AAVSO/VStar/actions/workflows/vstar-UT.yml">Workflow runs</a>
         <span class="footnote">
           &middot;
           A class is &ldquo;GUI&rdquo; when its source imports
@@ -402,6 +405,8 @@
       </div>
       <div class="card-footer">
         <a href="coverage/plugins/">Browse plugin UT coverage report</a>
+        <span class="sep">&middot;</span>
+        <a href="https://github.com/AAVSO/VStar/actions/workflows/plugin-UT.yml">Workflow runs</a>
       </div>
     </div>
 
@@ -430,6 +435,8 @@
           </div>
           <div class="sub-card-footer">
             <a href="spotbugs/">Browse full SpotBugs report</a>
+            <span class="sep">&middot;</span>
+            <a href="https://github.com/AAVSO/VStar/actions/workflows/spotbugs.yml">Workflow runs</a>
           </div>
         </div>
 
@@ -448,6 +455,8 @@
           </div>
           <div class="sub-card-footer">
             <a href="checker/">Browse full Checker report</a>
+            <span class="sep">&middot;</span>
+            <a href="https://github.com/AAVSO/VStar/actions/workflows/checkerframework.yml">Workflow runs</a>
           </div>
         </div>
 

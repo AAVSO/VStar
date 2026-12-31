@@ -255,7 +255,7 @@ jobs:
           footer a:hover { text-decoration:underline; }
         """
 
-        def set_index(label, meta):
+        def set_index(set_name, label, meta):
             meta_html = f'<div class="meta">{he.escape(meta)}</div>' if meta else ''
             return f"""<!DOCTYPE html>
         <html lang="en">
@@ -281,6 +281,10 @@ jobs:
           <div class="card">
             <h2>Plugin Docs</h2>
             <div class="links"><a href="plugin/">Browse all plugin docs &rarr;</a></div>
+          </div>
+          <div class="card">
+            <h2>Javadoc</h2>
+            <div class="links"><a href="../../../javadoc/vstar/{set_name}/">Browse Javadoc &rarr;</a></div>
           </div>
         </main>
         <footer><p><a href="https://github.com/AAVSO/VStar">AAVSO/VStar</a> &mdash;
@@ -326,7 +330,7 @@ jobs:
         for set_name, label, meta in sets:
             base = f'_site/docs/vstar/{set_name}'
             with open(f'{base}/index.html', 'w') as fh:
-                fh.write(set_index(label, meta))
+                fh.write(set_index(set_name, label, meta))
             pdf_names = [os.path.basename(p)
                          for p in glob.glob(f'{base}/plugin/*.pdf')]
             with open(f'{base}/plugin/index.html', 'w') as fh:

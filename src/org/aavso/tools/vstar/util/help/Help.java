@@ -54,7 +54,7 @@ public class Help {
 	 * Open the VStar Web page.
 	 */
 	public static void openVStarWebPage() {
-		openHelpURLInWebBrowser("https://www.aavso.org/vstar-overview");
+		openHelpURLInWebBrowser("https://aavso.github.io/VStar");
 	}
 	
 	/**

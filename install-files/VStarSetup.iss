@@ -8,7 +8,7 @@
   #define TheAppVersion "Unversioned"
 #endif
 #define TheAppPublisher "AAVSO"
-#define TheAppURL "https://aavso.org/vstar"
+#define TheAppURL "https://aavso.github.io/VStar/"
 #define TheAppExeName "VStar.exe"
 #define TheAppCnfName "VStar.ini"
 #define TheAppConfig "VStar Launcher Configuration"
