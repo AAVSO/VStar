@@ -41,12 +41,12 @@
 <body>
 <header>
   <h1>Checker Framework &mdash; Nullness Report</h1>
-  <p>Generated 2026-10-15</p>
+  <p>Generated 2026-12-31</p>
   <a class="home-link" href="../">&larr; Back to Project Health</a>
 </header>
 <main>
   <div class="summary">
-    <div class="stat"><div class="num">1617</div><div class="label">Total warnings</div></div>
+    <div class="stat"><div class="num">1618</div><div class="label">Total warnings</div></div>
     <div class="stat"><div class="num">953</div><div class="label">Nullness</div></div>
     <div class="stat"><div class="num">119</div><div class="label">Initialization</div></div>
   </div>
@@ -7069,6 +7069,9 @@
     [javac] /home/runner/work/VStar/VStar/src/org/aavso/tools/vstar/ui/resources/Star.java:27: warning: [initialization.field.uninitialized] the default constructor does not initialize field identifier
     [javac] 	private String identifier;
     [javac] 	               ^
+    [javac] /home/runner/work/VStar/VStar/src/org/aavso/tools/vstar/ui/resources/ResourceAccessor.java:127: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+    [javac]     public static URL getHelpHTMLResource() {
+    [javac]                       ^
     [javac] /home/runner/work/VStar/VStar/src/org/aavso/tools/vstar/ui/resources/ResourceAccessor.java:76: warning: [return] incompatible types in return.
     [javac]         return icon;
     [javac]                ^
@@ -7079,7 +7082,7 @@
     [javac]                ^
     [javac]   type of expression: @Initialized @Nullable Image
     [javac]   method return type: @Initialized @NonNull Image
-    [javac] /home/runner/work/VStar/VStar/src/org/aavso/tools/vstar/ui/resources/ResourceAccessor.java:136: warning: [return] incompatible types in return.
+    [javac] /home/runner/work/VStar/VStar/src/org/aavso/tools/vstar/ui/resources/ResourceAccessor.java:137: warning: [return] incompatible types in return.
     [javac]         return url;
     [javac]                ^
     [javac]   type of expression: @Initialized @Nullable URL
@@ -7563,7 +7566,7 @@
     [javac] Note: Recompile with -Xlint:deprecation for details.
     [javac] Note: Some input files use unchecked or unsafe operations.
     [javac] Note: Recompile with -Xlint:unchecked for details.
-    [javac] 1617 warnings
+    [javac] 1618 warnings
 </pre>
 </main>
 <footer><p><a href="https://github.com/AAVSO/VStar">AAVSO/VStar</a> &mdash;
