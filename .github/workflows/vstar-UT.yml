@@ -188,12 +188,21 @@ jobs:
         name: coverage-report-java${{ matrix.java }}
         path: test_report/coverage/
 
+    # Publish failed test runs too, so the dashboard doesn't keep showing
+    # the last passing results. Runs that failed without recording any
+    # test failures or errors (e.g. a timeout) are not published.
     - name: Checkout gh-pages
       if: >-
+        !cancelled() &&
         github.event_name == 'push' &&
         github.ref == 'refs/heads/master' &&
         matrix.java == '17' &&
-        steps.metrics.outputs.tests != '0'
+        steps.metrics.outcome == 'success' &&
+        steps.metrics.outputs.tests != '0' &&
+        (steps.tests.outcome == 'success' ||
+        steps.metrics.outputs.failures != '0' ||
+        steps.metrics.outputs.errors != '0')
+      id: checkout-pages
       uses: actions/checkout@v4
       with:
         ref: gh-pages
@@ -201,10 +210,13 @@ jobs:
 
     - name: Publish to dashboard
       if: >-
+        !cancelled() &&
         github.event_name == 'push' &&
         github.ref == 'refs/heads/master' &&
         matrix.java == '17' &&
-        steps.metrics.outputs.tests != '0'
+        steps.metrics.outcome == 'success' &&
+        steps.metrics.outputs.tests != '0' &&
+        steps.checkout-pages.outcome == 'success'
       run: |
         DATE=$(date -u +%Y-%m-%d)
         mkdir -p _site/health/data _site/health/coverage/vstar

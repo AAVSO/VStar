@@ -1,12 +1,11 @@
 [![VStar Unit Tests](https://github.com/AAVSO/VStar/actions/workflows/vstar-UT.yml/badge.svg)](https://github.com/AAVSO/VStar/actions/workflows/vstar-UT.yml)
 [![Plug-in Unit Tests](https://github.com/AAVSO/VStar/actions/workflows/plugin-UT.yml/badge.svg)](https://github.com/AAVSO/VStar/actions/workflows/plugin-UT.yml)
 [![Snapshot release](https://github.com/AAVSO/VStar/actions/workflows/snapshot-release.yml/badge.svg)](https://github.com/AAVSO/VStar/actions/workflows/snapshot-release.yml)
-[![CodeQL](https://github.com/AAVSO/VStar/actions/workflows/codeql.yml/badge.svg)](https://github.com/AAVSO/VStar/actions/workflows/codeql.yml)
-[![SpotBugs](https://github.com/AAVSO/VStar/actions/workflows/spotbugs.yml/badge.svg)](https://github.com/AAVSO/VStar/actions/workflows/spotbugs.yml)
-[![Checker Framework](https://github.com/AAVSO/VStar/actions/workflows/checkerframework.yml/badge.svg)](https://github.com/AAVSO/VStar/actions/workflows/checkerframework.yml)
+[![VStar coverage (non-GUI)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Faavso.github.io%2FVStar%2Fhealth%2Fdata%2Fcoverage.json&query=%24.line_coverage&label=VStar%20coverage%20%28non-GUI%29&color=informational)](https://aavso.github.io/VStar/health/)
+[![Plug-in coverage](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Faavso.github.io%2FVStar%2Fhealth%2Fdata%2Fplugin-coverage.json&query=%24.line_coverage&label=Plug-in%20coverage&color=informational)](https://aavso.github.io/VStar/health/)
 [![ascl:1407.013](https://img.shields.io/badge/ascl-1407.013-blue.svg?colorB=262256)](https://ascl.net/1407.013)
 
-**[Project Health Dashboard](https://aavso.github.io/VStar/)** &mdash; coverage reports, static analysis
+**[Project Health Dashboard](https://aavso.github.io/VStar/health/)** &mdash; coverage reports, static analysis
 
 ## VStar
 
