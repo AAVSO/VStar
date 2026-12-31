@@ -130,15 +130,6 @@
 
   .tile:active { transform: scale(0.99); }
 
-  /* Centre a lone last tile in the 2-column grid */
-  @media (min-width: 640px) {
-    .tile:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-      max-width: calc(50% - 0.625rem);
-      justify-self: center;
-    }
-  }
-
   .intro {
     color: var(--text-muted);
     font-size: 0.95rem;
@@ -205,8 +196,10 @@
       <p>AAVSO variable star data visualisation and analysis tool</p>
     </div>
     <nav class="header-links">
+      <a href="about/">About</a>
       <a href="https://github.com/AAVSO/VStar">GitHub</a>
       <a href="https://github.com/AAVSO/VStar/wiki">Wiki</a>
+      <a href="citing/">Citing</a>
     </nav>
   </div>
 </header>
@@ -256,13 +249,6 @@
       <p>Continuous integration status: VStar and plugin unit tests, code coverage,
          SpotBugs and Checker Framework static analysis. Refreshed on every push to master.</p>
       <span class="arrow">View dashboard &rarr;</span>
-    </a>
-
-    <a class="tile" href="about/">
-      <h2>About &amp; Citing</h2>
-      <p>Project history and credits, how to cite VStar in a paper,
-         licence, and third-party libraries.</p>
-      <span class="arrow">About VStar &rarr;</span>
     </a>
 
   </div>
